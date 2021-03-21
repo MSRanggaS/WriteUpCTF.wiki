@@ -35,3 +35,29 @@ File yang tertera disana bisa di download dan setelah dibuka menggunakan notepad
 Terlampir file .zip yang didalamnya terdapat folder, dan seterusnya sampai terdapat sebuah file dan apabila dibuka maka akan mendapatkan flagnya
 
 ![](https://cdn.discordapp.com/attachments/719563511981670441/823197719219798016/unknown.png)
+
+### Magikarp Ground Mission
+
+Terdapat sebuah perintah berurutan di hint yang mengarahkan untuk login di webshell, kemudian kita tinggal mengakses akses file flag yang terdapat di penyimpanan user tersebut hingga mendapatkan flagnya
+
+![](https://media.discordapp.net/attachments/719563511981670441/822006455514431488/unknown.png)
+
+### Wireshark doo dooo do doo...
+
+Soal tersebut membutuhkan sebuah aplikasi bernama wireshark untuk membuka file yang terlampir, Setelah melakukan beberapa percobaan dan mencari dari sejumlah sumber, maka bisa ditemukanlah flagnya
+
+![](https://cdn.discordapp.com/attachments/719563511981670441/823191773119250452/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/719563511981670441/823191979726077952/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/719563511981670441/823192071165706260/unknown.png)
+
+setelah didapatkan flag dalam format cipher text, tinggal men-decode dengan vigenere cipher dan didapatkanlah flagnya
+
+![](https://cdn.discordapp.com/attachments/719563511981670441/823192771518791680/unknown.png)
+
+### Some Assembly Required 1
+
+Link tersebut setelah saya inspect di firefox tidak terdapat apa apa, namun setelah saya coba inspect di chrome, saya menemukan flagnya
+
+![](https://cdn.discordapp.com/attachments/719563511981670441/823200848405594112/unknown.png)
