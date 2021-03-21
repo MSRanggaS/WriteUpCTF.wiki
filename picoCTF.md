@@ -48,7 +48,7 @@ Soal tersebut membutuhkan sebuah aplikasi bernama wireshark untuk membuka file y
 
 ![](https://cdn.discordapp.com/attachments/719563511981670441/823191773119250452/unknown.png)
 
-![](https://cdn.discordapp.com/attachments/719563511981670441/823191979726077952/unknown.png)
+![](https://cdn.discordapp.com/attachments/719563511981670441/823201551052570664/unknown.png)
 
 ![](https://cdn.discordapp.com/attachments/719563511981670441/823192071165706260/unknown.png)
 
