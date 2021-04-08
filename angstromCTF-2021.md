@@ -28,3 +28,8 @@ Soal berikut mengharuskan kita untuk men-decrypt cipher text berbasis HEX terseb
 
 ![exclusive cipher](https://cdn.discordapp.com/attachments/710487716248289290/829630824470544404/unknown.png)
 
+### Relatively Simple Algorithm
+
+Soal berikut menggunakan RSA cipher. Dengan diketahui n, p, q, e, dan c nya, maka kita bisa langsung memasukkannya ke rumus c^d mod n. Untuk mengetahui d nya adalah dengan phi = (p-1)*(q-1). Kemudian dengan library pycryptodome maka tinggal memasukkan d = inverse(e,phi) dan didapatkanlah sebuah bilangan. Kemudian bilangan tersebut dijadikan menjadi byte dan didapatkanlah flagnya
+
+![RSA](https://cdn.discordapp.com/attachments/710487716248289290/829631744675151893/unknown.png)
